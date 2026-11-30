@@ -608,8 +608,17 @@
   "title": "Garunesia",
   "url": "https://www.youtube.com/@garunesia"
  },
- "generated_at": "2026-11-30T11:23:03Z",
- "live": [],
+ "generated_at": "2026-11-30T13:38:53Z",
+ "live": [
+  {
+   "closes": "2026-12-01T12:50:35Z",
+   "id": "ItH2kBHDTOc",
+   "published": "2026-11-30T12:50:35Z",
+   "thumb": "https://i.ytimg.com/vi/ItH2kBHDTOc/mqdefault.jpg",
+   "title": "Boaz vs Gonzales: Siapa Lebih Hebat? 🥊",
+   "top": []
+  }
+ ],
  "months": {
   "2026-10": [
    {
