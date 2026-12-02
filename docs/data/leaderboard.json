@@ -608,8 +608,38 @@
   "title": "Garunesia",
   "url": "https://www.youtube.com/@garunesia"
  },
- "generated_at": "2026-12-02T12:24:32Z",
- "live": [],
+ "generated_at": "2026-12-02T15:29:04Z",
+ "live": [
+  {
+   "closes": "2026-12-03T13:15:20Z",
+   "id": "0EpwFjrzieA",
+   "published": "2026-12-02T13:15:20Z",
+   "thumb": "https://i.ytimg.com/vi/0EpwFjrzieA/mqdefault.jpg",
+   "title": "Dicap pengkhianat, tapi hatinya tetap biru!",
+   "top": [
+    {
+     "avatar": "https://yt3.ggpht.com/gJ3erKn6ZFQh1b953ZBTzwylkL2HBJQlOps5tfohVTmkct26qwuP8o3j6FEH6LXNlfpUk9zksg=s48-c-k-c0x00ffffff-no-rj",
+     "handle": "@HAFIZHCCV",
+     "id": "UCfJrCrwlfFS1FvXUpz7xIXw",
+     "name": "HAFIZHCCV",
+     "points": 5,
+     "rank": 1,
+     "time": "2026-12-02T14:06:13Z",
+     "url": "http://www.youtube.com/@HAFIZHCCV"
+    },
+    {
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n6ZBBa_3wssvZ-3uYejR-pYif7bZ3F-sJr33JSyktwwYCCLRkkFCHIjZW7Up1yAzVU4w=s88-c-k-c0x00ffffff-no-rj",
+     "handle": "@ahmadtamis",
+     "id": "UC2L8TgikIUZi3mxjme6yUCA",
+     "name": "Ahmad Tamis",
+     "points": 4,
+     "rank": 2,
+     "time": "2026-12-02T14:08:38Z",
+     "url": "https://www.youtube.com/@ahmadtamis"
+    }
+   ]
+  }
+ ],
  "months": {
   "2026-10": [
    {
