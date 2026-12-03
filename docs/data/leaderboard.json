@@ -608,7 +608,7 @@
   "title": "Garunesia",
   "url": "https://www.youtube.com/@garunesia"
  },
- "generated_at": "2026-12-03T09:58:05Z",
+ "generated_at": "2026-12-03T12:33:28Z",
  "live": [
   {
    "closes": "2026-12-03T13:15:20Z",
@@ -646,6 +646,16 @@
      "rank": 3,
      "time": "2026-12-03T08:16:38Z",
      "url": "http://www.youtube.com/@tauri84"
+    },
+    {
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mB0AEzuPBnHUnbJ05Kn6OFC0GWil99rk2mq0C8tMcOp8jSTPBxtIYFzdnOER1R9KYpvA=s48-c-k-c0x00ffffff-no-rj",
+     "handle": "@TonoHartono-v8v6x",
+     "id": "UCLKwL9LGnYQqcP5Loa_sgjw",
+     "name": "TonoHartono-v8v6x",
+     "points": 2,
+     "rank": 4,
+     "time": "2026-12-03T10:32:22Z",
+     "url": "http://www.youtube.com/@TonoHartono-v8v6x"
     }
    ]
   }
