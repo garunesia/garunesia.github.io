@@ -608,7 +608,7 @@
   "title": "Garunesia",
   "url": "https://www.youtube.com/@garunesia"
  },
- "generated_at": "2026-12-02T15:29:04Z",
+ "generated_at": "2026-12-03T09:58:05Z",
  "live": [
   {
    "closes": "2026-12-03T13:15:20Z",
@@ -636,6 +636,16 @@
      "rank": 2,
      "time": "2026-12-02T14:08:38Z",
      "url": "https://www.youtube.com/@ahmadtamis"
+    },
+    {
+     "avatar": "https://yt3.ggpht.com/93TXU_b_jexAtD7glhMwQg6ILV8nIfgoPexPPmsUA_6ZD5psK5ICvo4nzIQKwznYuCgvOumF=s48-c-k-c0x00ffffff-no-rj",
+     "handle": "@tauri84",
+     "id": "UCQbq_U3hDO-okwlvAePgDiw",
+     "name": "tauri84",
+     "points": 3,
+     "rank": 3,
+     "time": "2026-12-03T08:16:38Z",
+     "url": "http://www.youtube.com/@tauri84"
     }
    ]
   }
