@@ -371,6 +371,13 @@
    "title": "Sandi Sanjaya",
    "url": "https://www.youtube.com/@sandisanjaya-qz8jd"
   },
+  "UCiQKdsC7BCCmPhUN_W_4Bzg": {
+   "avatar": "https://yt3.ggpht.com/ytc/AIdro_lmll46sD9HE0JPMCqDymUGNvJYAq4bhRPbWEB9vbzTwOR0Rf3KPABK3KX5L8nSwcWiyg=s88-c-k-c0x00ffffff-no-rj",
+   "fetched": "2026-12-04T14:32:40Z",
+   "handle": "@muhammadikhsan-n4d",
+   "title": "muhammad ikhsan",
+   "url": "https://www.youtube.com/@muhammadikhsan-n4d"
+  },
   "UCj8sb7t9opQZuvm7mgGPkIQ": {
    "avatar": "https://yt3.ggpht.com/ytc/AIdro_kz3lQ9Hqs6oAEsOL6PXqKBaGQAfhnhuZ4AM0OQgQz89_f1bm0WwWRi6kOnIQ-se2plZQ=s88-c-k-c0x00ffffff-no-rj",
    "fetched": "2026-11-27T19:13:43Z",
@@ -917,6 +924,43 @@
      "rank": 1,
      "time": "2026-11-29T11:47:59Z",
      "url": "http://www.youtube.com/@Sayedalif-y6m"
+    }
+   ]
+  },
+  "GX0ows_n1kc": {
+   "closes": "2026-12-04T12:55:21Z",
+   "id": "GX0ows_n1kc",
+   "published": "2026-12-03T12:55:21Z",
+   "status": "final",
+   "thumb": "https://i.ytimg.com/vi/GX0ows_n1kc/mqdefault.jpg",
+   "title": "Ditekel Beckham, Lalu Tukar Jersey! 😱⚽",
+   "top": [
+    {
+     "author_id": "UCw9vJ7r92RI5scv7Z2Ky1Ow",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n-ipYGNyWfz12ONyTS5rSab8KjOyO2zchxWqeHFrPUeLIIa2HS4OmlreGaAFKDd_6j1g=s48-c-k-c0x00ffffff-no-rj",
+     "display": "@Sayedalif-y6m",
+     "points": 5,
+     "rank": 1,
+     "time": "2026-12-03T13:03:38Z",
+     "url": "http://www.youtube.com/@Sayedalif-y6m"
+    },
+    {
+     "author_id": "UCk2hS7nBR9uT7zpwz3EnMcg",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mA5iYFWQWr-erQfOrpRSPi7uAL1ykOBKRSbPBDp88Z1xyBT7Je5IKp6_AckwgwsDEc-Q=s48-c-k-c0x00ffffff-no-rj",
+     "display": "@SyukurGanteng-y1f",
+     "points": 4,
+     "rank": 2,
+     "time": "2026-12-03T23:59:40Z",
+     "url": "http://www.youtube.com/@SyukurGanteng-y1f"
+    },
+    {
+     "author_id": "UCiQKdsC7BCCmPhUN_W_4Bzg",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lmll46sD9HE0JPMCqDymUGNvJYAq4bhRPbWEB9vbzTwOR0Rf3KPABK3KX5L8nSwcWiyg=s48-c-k-c0x00ffffff-no-rj",
+     "display": "@muhammadikhsan-n4d",
+     "points": 3,
+     "rank": 3,
+     "time": "2026-12-04T01:18:27Z",
+     "url": "http://www.youtube.com/@muhammadikhsan-n4d"
     }
    ]
   },
