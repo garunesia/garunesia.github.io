@@ -608,7 +608,7 @@
   "title": "Garunesia",
   "url": "https://www.youtube.com/@garunesia"
  },
- "generated_at": "2026-12-03T15:45:57Z",
+ "generated_at": "2026-12-04T01:25:13Z",
  "live": [
   {
    "closes": "2026-12-04T12:55:21Z",
@@ -626,6 +626,26 @@
      "rank": 1,
      "time": "2026-12-03T13:03:38Z",
      "url": "https://www.youtube.com/@sayedalif-y6m"
+    },
+    {
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mA5iYFWQWr-erQfOrpRSPi7uAL1ykOBKRSbPBDp88Z1xyBT7Je5IKp6_AckwgwsDEc-Q=s88-c-k-c0x00ffffff-no-rj",
+     "handle": "@syukurganteng-y1f",
+     "id": "UCk2hS7nBR9uT7zpwz3EnMcg",
+     "name": "Syukur Ganteng",
+     "points": 4,
+     "rank": 2,
+     "time": "2026-12-03T23:59:40Z",
+     "url": "https://www.youtube.com/@syukurganteng-y1f"
+    },
+    {
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lmll46sD9HE0JPMCqDymUGNvJYAq4bhRPbWEB9vbzTwOR0Rf3KPABK3KX5L8nSwcWiyg=s48-c-k-c0x00ffffff-no-rj",
+     "handle": "@muhammadikhsan-n4d",
+     "id": "UCiQKdsC7BCCmPhUN_W_4Bzg",
+     "name": "muhammadikhsan-n4d",
+     "points": 3,
+     "rank": 3,
+     "time": "2026-12-04T01:18:27Z",
+     "url": "http://www.youtube.com/@muhammadikhsan-n4d"
     }
    ]
   }
