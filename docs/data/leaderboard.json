@@ -608,7 +608,7 @@
   "title": "Garunesia",
   "url": "https://www.youtube.com/@garunesia"
  },
- "generated_at": "2026-12-04T22:05:42Z",
+ "generated_at": "2026-12-04T23:09:56Z",
  "live": [
   {
    "closes": "2026-12-05T12:30:21Z",
@@ -646,6 +646,26 @@
      "rank": 3,
      "time": "2026-12-04T22:00:37Z",
      "url": "http://www.youtube.com/@afifjuradi8743"
+    },
+    {
+     "avatar": "https://yt3.ggpht.com/5w0Y1kWYfMsprdAKxk3H1LCqszSmW4A4F7hUfB_W1KLbT41aKgyZBH-K5dkBsjIxj6SXGpLwrw=s48-c-k-c0x00ffffff-no-rj",
+     "handle": "@afnanxsigma",
+     "id": "UCI2vnDLromzNEqFi_-onaCw",
+     "name": "afnanxsigma",
+     "points": 2,
+     "rank": 4,
+     "time": "2026-12-04T22:25:45Z",
+     "url": "http://www.youtube.com/@afnanxsigma"
+    },
+    {
+     "avatar": "https://yt3.ggpht.com/ziT6sW8z-s5oNgxDjkeeMpGF4wXEa5SaGwfHnP7AAK4TKcXHjgCsNt7ZD37nabq_GlKjAql6AZA=s48-c-k-c0x00ffffff-no-rj",
+     "handle": "@Johnrealcuy",
+     "id": "UCwj4muaw7PoEs_EO3ZRTAbA",
+     "name": "Johnrealcuy",
+     "points": 1,
+     "rank": 5,
+     "time": "2026-12-04T22:33:13Z",
+     "url": "http://www.youtube.com/@Johnrealcuy"
     }
    ]
   }
