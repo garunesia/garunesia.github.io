@@ -608,8 +608,38 @@
   "title": "Garunesia",
   "url": "https://www.youtube.com/@garunesia"
  },
- "generated_at": "2026-12-05T13:22:43Z",
- "live": [],
+ "generated_at": "2026-12-05T14:58:14Z",
+ "live": [
+  {
+   "closes": "2026-12-06T13:45:37Z",
+   "id": "iowTCLaSKBA",
+   "published": "2026-12-05T13:45:37Z",
+   "thumb": "https://i.ytimg.com/vi/iowTCLaSKBA/mqdefault.jpg",
+   "title": "Kisah Sang Profesor Lini Tengah Garuda!",
+   "top": [
+    {
+     "avatar": "https://yt3.ggpht.com/El31f7mRKmlmj5ryVnGvdJhivn3E57K2pDkoFE6TQBUdZtxkecD5uJHHU99c6PWrfbc5or1J3g=s48-c-k-c0x00ffffff-no-rj",
+     "handle": "@Ghani-k9p",
+     "id": "UCj-dwzw68jhiDNvoe4PW6yw",
+     "name": "Ghani-k9p",
+     "points": 5,
+     "rank": 1,
+     "time": "2026-12-05T14:16:21Z",
+     "url": "http://www.youtube.com/@Ghani-k9p"
+    },
+    {
+     "avatar": "https://yt3.ggpht.com/8ZZPiqwI-ZP0UgTkAITOLYvfZRIC888WHtgAjnklgqsvrKES0W1yIXNfwBYZoIKxVpq7PNOy4Q=s48-c-k-c0x00ffffff-no-rj",
+     "handle": "@JundanFadhil",
+     "id": "UCzDJBsRz7v1PGTse26Mmdqg",
+     "name": "JundanFadhil",
+     "points": 4,
+     "rank": 2,
+     "time": "2026-12-05T14:23:55Z",
+     "url": "http://www.youtube.com/@JundanFadhil"
+    }
+   ]
+  }
+ ],
  "months": {
   "2026-10": [
    {
