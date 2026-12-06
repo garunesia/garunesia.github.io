@@ -608,8 +608,17 @@
   "title": "Garunesia",
   "url": "https://www.youtube.com/@garunesia"
  },
- "generated_at": "2026-12-06T15:00:16Z",
- "live": [],
+ "generated_at": "2026-12-06T17:02:14Z",
+ "live": [
+  {
+   "closes": "2026-12-07T16:10:01Z",
+   "id": "m3ZMaB83YtA",
+   "published": "2026-12-06T16:10:01Z",
+   "thumb": "https://i.ytimg.com/vi/m3ZMaB83YtA/mqdefault.jpg",
+   "title": "Mitchell Baker vs Ole Romeny: Siapa Striker Terbaik?",
+   "top": []
+  }
+ ],
  "months": {
   "2026-10": [
    {
