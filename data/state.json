@@ -140,6 +140,13 @@
    "title": "afif juradi",
    "url": "https://www.youtube.com/@afifjuradi8743"
   },
+  "UCGjpKH92T-nZ2aLh3XL2XaQ": {
+   "avatar": "https://yt3.ggpht.com/ytc/AIdro_m3yH3CkDYbBlrEro0QnKb_ItobeFHLwKuQcGuP0f6Bn7OoKZ8W5OF5gGcuK2Gkd9LxEg=s88-c-k-c0x00ffffff-no-rj",
+   "fetched": "2026-12-08T16:22:22Z",
+   "handle": "@junabayu-v9d",
+   "title": "Juna Bayu",
+   "url": "https://www.youtube.com/@junabayu-v9d"
+  },
   "UCGmvKZM5ImWcRZc6LOUf9PA": {
    "avatar": "https://yt3.ggpht.com/ytc/AIdro_ltG5Vixvi3d0Yh00mrIlUB2on93_zWY8hkMojmBpX9mvBiNJjt4vNgL5Rn8XCPf9bnFg=s88-c-k-c0x00ffffff-no-rj",
    "fetched": "2026-12-04T19:28:25Z",
@@ -301,6 +308,13 @@
    "title": "LAES",
    "url": "https://www.youtube.com/@loes-f3v"
   },
+  "UCXD0-lz6THwoumWedwO8pKg": {
+   "avatar": "https://yt3.ggpht.com/ytc/AIdro_mYUyKyCmfs5ALPs0ZdSF2CREATxBhFdbH8IDEMq9k=s88-c-k-c0x00ffffff-no-rj",
+   "fetched": "2026-12-08T16:22:22Z",
+   "handle": "@bagussetyadi7984",
+   "title": "Bagus Setyadi",
+   "url": "https://www.youtube.com/@bagussetyadi7984"
+  },
   "UCY0i-CLz0BD1sJ7XFJPOlng": {
    "avatar": "https://yt3.ggpht.com/OWH_As6eZMwW7ePUqb1RJ-lz7pSh8uGPDH7JmhWM6BfHarrmGSWDTJi-dAZ4ESpJRLg7lDsbJRU=s88-c-k-c0x00ffffff-no-rj",
    "fetched": "2026-12-04T19:28:25Z",
@@ -363,6 +377,13 @@
    "handle": "@wongtuwek-o4k",
    "title": "Wong Tuwek",
    "url": "https://www.youtube.com/@wongtuwek-o4k"
+  },
+  "UCcnFLtMyhpARJErgltgCYSw": {
+   "avatar": "https://yt3.ggpht.com/ytc/AIdro_lq_ys0z-F8TY71iMY238mtSI7xHTtIfK5xpj_ArOwQ_Y1a86jQgSV_wej4oKrByN5fYQ=s88-c-k-c0x00ffffff-no-rj",
+   "fetched": "2026-12-08T16:22:22Z",
+   "handle": "@dimasanansaputra1810",
+   "title": "Dimas Anan saputra",
+   "url": "https://www.youtube.com/@dimasanansaputra1810"
   },
   "UCdBeLfDH4ink3xmXE1ZBdKQ": {
    "avatar": "https://yt3.ggpht.com/ytc/AIdro_kjfnDM3FswbKGQ1wf_oOpsVVAIBdU8uu5aaiWD0ik=s88-c-k-c0x00ffffff-no-rj",
@@ -1624,6 +1645,61 @@
      "rank": 2,
      "time": "2026-11-14T02:35:17Z",
      "url": "http://www.youtube.com/@Sayedalif-y6m"
+    }
+   ]
+  },
+  "cnDaG9t5jMc": {
+   "closes": "2026-12-08T15:10:18Z",
+   "id": "cnDaG9t5jMc",
+   "published": "2026-12-07T15:10:18Z",
+   "status": "final",
+   "thumb": "https://i.ytimg.com/vi/cnDaG9t5jMc/mqdefault.jpg",
+   "title": "Masih Ingat Kiper AFF 2010 Ini? 🧤🇮🇩",
+   "top": [
+    {
+     "author_id": "UC2L8TgikIUZi3mxjme6yUCA",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n6ZBBa_3wssvZ-3uYejR-pYif7bZ3F-sJr33JSyktwwYCCLRkkFCHIjZW7Up1yAzVU4w=s48-c-k-c0x00ffffff-no-rj",
+     "display": "@AhmadTamis",
+     "points": 5,
+     "rank": 1,
+     "time": "2026-12-07T15:29:43Z",
+     "url": "http://www.youtube.com/@AhmadTamis"
+    },
+    {
+     "author_id": "UCcnFLtMyhpARJErgltgCYSw",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lq_ys0z-F8TY71iMY238mtSI7xHTtIfK5xpj_ArOwQ_Y1a86jQgSV_wej4oKrByN5fYQ=s48-c-k-c0x00ffffff-no-rj",
+     "display": "@dimasanansaputra1810",
+     "points": 4,
+     "rank": 2,
+     "time": "2026-12-08T00:29:18Z",
+     "url": "http://www.youtube.com/@dimasanansaputra1810"
+    },
+    {
+     "author_id": "UCGjpKH92T-nZ2aLh3XL2XaQ",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m3yH3CkDYbBlrEro0QnKb_ItobeFHLwKuQcGuP0f6Bn7OoKZ8W5OF5gGcuK2Gkd9LxEg=s48-c-k-c0x00ffffff-no-rj",
+     "display": "@JunaBayu-v9d",
+     "points": 3,
+     "rank": 3,
+     "time": "2026-12-08T03:08:06Z",
+     "url": "http://www.youtube.com/@JunaBayu-v9d"
+    },
+    {
+     "author_id": "UC-wDhKHgPEfzf3QrpXoiGPg",
+     "avatar": "https://yt3.ggpht.com/-MnlFouFzUqmxGmwM6z5-wFsnnPYRLfv2QIGi4Cly-ij3Yl7JRDQRkza-ALL7_P9ezjHxe0fNA=s48-c-k-c0x00ffffff-no-rj",
+     "display": "@fansbentengnusantara",
+     "points": 2,
+     "rank": 4,
+     "time": "2026-12-08T05:57:13Z",
+     "url": "http://www.youtube.com/@fansbentengnusantara"
+    },
+    {
+     "author_id": "UCXD0-lz6THwoumWedwO8pKg",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mYUyKyCmfs5ALPs0ZdSF2CREATxBhFdbH8IDEMq9k=s48-c-k-c0x00ffffff-no-rj",
+     "display": "@bagussetyadi7984",
+     "points": 1,
+     "rank": 5,
+     "time": "2026-12-08T07:14:57Z",
+     "url": "http://www.youtube.com/@bagussetyadi7984"
     }
    ]
   },

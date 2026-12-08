@@ -13,26 +13,26 @@
    "url": "https://www.youtube.com/@sayedalif-y6m"
   },
   {
-   "appearances": 11,
+   "appearances": 12,
    "avatar": "https://yt3.ggpht.com/74izCsCZcRgn-hyhEm1LXBmQswhLbNT57hPWqF2Zij_JG-7W7y9FJiBrx27isEka7HxGOgbJVQ=s88-c-k-c0x00ffffff-no-rj",
    "best_streak": 4,
    "firsts": 6,
    "handle": "@ak70football",
    "id": "UC-wDhKHgPEfzf3QrpXoiGPg",
    "name": "jejaksikancil",
-   "points": 48,
+   "points": 50,
    "rank": 2,
    "url": "https://www.youtube.com/@ak70football"
   },
   {
-   "appearances": 7,
+   "appearances": 8,
    "avatar": "https://yt3.ggpht.com/ytc/AIdro_n6ZBBa_3wssvZ-3uYejR-pYif7bZ3F-sJr33JSyktwwYCCLRkkFCHIjZW7Up1yAzVU4w=s88-c-k-c0x00ffffff-no-rj",
    "best_streak": 3,
-   "firsts": 4,
+   "firsts": 5,
    "handle": "@ahmadtamis",
    "id": "UC2L8TgikIUZi3mxjme6yUCA",
    "name": "Ahmad Tamis",
-   "points": 31,
+   "points": 36,
    "rank": 3,
    "url": "https://www.youtube.com/@ahmadtamis"
   },
@@ -517,6 +517,18 @@
    "url": "https://www.youtube.com/@jundanfadhil"
   },
   {
+   "appearances": 1,
+   "avatar": "https://yt3.ggpht.com/ytc/AIdro_lq_ys0z-F8TY71iMY238mtSI7xHTtIfK5xpj_ArOwQ_Y1a86jQgSV_wej4oKrByN5fYQ=s88-c-k-c0x00ffffff-no-rj",
+   "best_streak": 1,
+   "firsts": 0,
+   "handle": "@dimasanansaputra1810",
+   "id": "UCcnFLtMyhpARJErgltgCYSw",
+   "name": "Dimas Anan saputra",
+   "points": 4,
+   "rank": 44,
+   "url": "https://www.youtube.com/@dimasanansaputra1810"
+  },
+  {
    "appearances": 2,
    "avatar": "https://yt3.ggpht.com/XDy5LXzxHNzM1tL6YyFKiryzPKBxvGlQNxNF2BP9WfjUm4QrE9dA2LyPU_SW0pMrfPhvQLUEWvk=s88-c-k-c0x00ffffff-no-rj",
    "best_streak": 1,
@@ -525,7 +537,7 @@
    "id": "UCYQjLdlcAJoDKDmVRkSjLyQ",
    "name": "@ENRIOCI",
    "points": 3,
-   "rank": 44,
+   "rank": 45,
    "url": "https://www.youtube.com/@enzzgm"
   },
   {
@@ -537,7 +549,7 @@
    "id": "UCs_WTFk3RBTUivsuxRDghNg",
    "name": "Gimelton",
    "points": 3,
-   "rank": 45,
+   "rank": 46,
    "url": "https://www.youtube.com/@geg-77"
   },
   {
@@ -549,7 +561,7 @@
    "id": "UCdT1ORJnZjYrADNmb5JvB9w",
    "name": "H. Ahmad Badrus Syarof",
    "points": 3,
-   "rank": 46,
+   "rank": 47,
    "url": "https://www.youtube.com/@h.ahmadbadrussyarof"
   },
   {
@@ -561,7 +573,7 @@
    "id": "UCnS-qeGf2GyUOOEIwMwUNgQ",
    "name": "Zaidan Muhammad",
    "points": 3,
-   "rank": 47,
+   "rank": 48,
    "url": "https://www.youtube.com/@zaidanmuhammad-p1c4r"
   },
   {
@@ -573,7 +585,7 @@
    "id": "UCE9wPbEjc0OzxaBbOsAenPg",
    "name": "Supriati",
    "points": 3,
-   "rank": 48,
+   "rank": 49,
    "url": "https://www.youtube.com/@supriati-z5u"
   },
   {
@@ -585,20 +597,8 @@
    "id": "UCj8sb7t9opQZuvm7mgGPkIQ",
    "name": "Wahyu Yuni",
    "points": 3,
-   "rank": 49,
-   "url": "https://www.youtube.com/@wahyuyuni-oj7cf"
-  },
-  {
-   "appearances": 1,
-   "avatar": "https://yt3.ggpht.com/W0UmdqbcP_B-f9O8drJc3IVaHu7ZUqzpYPlgpNv1Ur5VUIn_hvji5ReguOaiK_JVW20TTPQs=s88-c-k-c0x00ffffff-no-rj",
-   "best_streak": 1,
-   "firsts": 0,
-   "handle": "@yayatsatria",
-   "id": "UC4pAlRzUxrKRXg-eKrlIusA",
-   "name": "Yayat Satria",
-   "points": 3,
    "rank": 50,
-   "url": "https://www.youtube.com/@yayatsatria"
+   "url": "https://www.youtube.com/@wahyuyuni-oj7cf"
   }
  ],
  "channel": {
@@ -608,7 +608,7 @@
   "title": "Garunesia",
   "url": "https://www.youtube.com/@garunesia"
  },
- "generated_at": "2026-12-08T14:31:40Z",
+ "generated_at": "2026-12-08T16:22:22Z",
  "live": [
   {
    "closes": "2026-12-09T12:35:37Z",
@@ -636,65 +636,6 @@
      "rank": 2,
      "time": "2026-12-08T13:57:36Z",
      "url": "https://www.youtube.com/@ahmadtamis"
-    }
-   ]
-  },
-  {
-   "closes": "2026-12-08T15:10:18Z",
-   "id": "cnDaG9t5jMc",
-   "published": "2026-12-07T15:10:18Z",
-   "thumb": "https://i.ytimg.com/vi/cnDaG9t5jMc/mqdefault.jpg",
-   "title": "Masih Ingat Kiper AFF 2010 Ini? 🧤🇮🇩",
-   "top": [
-    {
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n6ZBBa_3wssvZ-3uYejR-pYif7bZ3F-sJr33JSyktwwYCCLRkkFCHIjZW7Up1yAzVU4w=s88-c-k-c0x00ffffff-no-rj",
-     "handle": "@ahmadtamis",
-     "id": "UC2L8TgikIUZi3mxjme6yUCA",
-     "name": "Ahmad Tamis",
-     "points": 5,
-     "rank": 1,
-     "time": "2026-12-07T15:29:43Z",
-     "url": "https://www.youtube.com/@ahmadtamis"
-    },
-    {
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lq_ys0z-F8TY71iMY238mtSI7xHTtIfK5xpj_ArOwQ_Y1a86jQgSV_wej4oKrByN5fYQ=s48-c-k-c0x00ffffff-no-rj",
-     "handle": "@dimasanansaputra1810",
-     "id": "UCcnFLtMyhpARJErgltgCYSw",
-     "name": "dimasanansaputra1810",
-     "points": 4,
-     "rank": 2,
-     "time": "2026-12-08T00:29:18Z",
-     "url": "http://www.youtube.com/@dimasanansaputra1810"
-    },
-    {
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m3yH3CkDYbBlrEro0QnKb_ItobeFHLwKuQcGuP0f6Bn7OoKZ8W5OF5gGcuK2Gkd9LxEg=s48-c-k-c0x00ffffff-no-rj",
-     "handle": "@JunaBayu-v9d",
-     "id": "UCGjpKH92T-nZ2aLh3XL2XaQ",
-     "name": "JunaBayu-v9d",
-     "points": 3,
-     "rank": 3,
-     "time": "2026-12-08T03:08:06Z",
-     "url": "http://www.youtube.com/@JunaBayu-v9d"
-    },
-    {
-     "avatar": "https://yt3.ggpht.com/74izCsCZcRgn-hyhEm1LXBmQswhLbNT57hPWqF2Zij_JG-7W7y9FJiBrx27isEka7HxGOgbJVQ=s88-c-k-c0x00ffffff-no-rj",
-     "handle": "@ak70football",
-     "id": "UC-wDhKHgPEfzf3QrpXoiGPg",
-     "name": "jejaksikancil",
-     "points": 2,
-     "rank": 4,
-     "time": "2026-12-08T05:57:13Z",
-     "url": "https://www.youtube.com/@ak70football"
-    },
-    {
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mYUyKyCmfs5ALPs0ZdSF2CREATxBhFdbH8IDEMq9k=s48-c-k-c0x00ffffff-no-rj",
-     "handle": "@bagussetyadi7984",
-     "id": "UCXD0-lz6THwoumWedwO8pKg",
-     "name": "bagussetyadi7984",
-     "points": 1,
-     "rank": 5,
-     "time": "2026-12-08T07:14:57Z",
-     "url": "http://www.youtube.com/@bagussetyadi7984"
     }
    ]
   }
@@ -1354,14 +1295,14 @@
   ],
   "2026-12": [
    {
-    "appearances": 3,
+    "appearances": 4,
     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n6ZBBa_3wssvZ-3uYejR-pYif7bZ3F-sJr33JSyktwwYCCLRkkFCHIjZW7Up1yAzVU4w=s88-c-k-c0x00ffffff-no-rj",
     "best_streak": 2,
-    "firsts": 1,
+    "firsts": 2,
     "handle": "@ahmadtamis",
     "id": "UC2L8TgikIUZi3mxjme6yUCA",
     "name": "Ahmad Tamis",
-    "points": 13,
+    "points": 18,
     "rank": 1,
     "url": "https://www.youtube.com/@ahmadtamis"
    },
@@ -1474,6 +1415,18 @@
     "url": "https://www.youtube.com/@jundanfadhil"
    },
    {
+    "appearances": 1,
+    "avatar": "https://yt3.ggpht.com/ytc/AIdro_lq_ys0z-F8TY71iMY238mtSI7xHTtIfK5xpj_ArOwQ_Y1a86jQgSV_wej4oKrByN5fYQ=s88-c-k-c0x00ffffff-no-rj",
+    "best_streak": 1,
+    "firsts": 0,
+    "handle": "@dimasanansaputra1810",
+    "id": "UCcnFLtMyhpARJErgltgCYSw",
+    "name": "Dimas Anan saputra",
+    "points": 4,
+    "rank": 11,
+    "url": "https://www.youtube.com/@dimasanansaputra1810"
+   },
+   {
     "appearances": 2,
     "avatar": "https://yt3.ggpht.com/XDy5LXzxHNzM1tL6YyFKiryzPKBxvGlQNxNF2BP9WfjUm4QrE9dA2LyPU_SW0pMrfPhvQLUEWvk=s88-c-k-c0x00ffffff-no-rj",
     "best_streak": 1,
@@ -1482,7 +1435,7 @@
     "id": "UCYQjLdlcAJoDKDmVRkSjLyQ",
     "name": "@ENRIOCI",
     "points": 3,
-    "rank": 11,
+    "rank": 12,
     "url": "https://www.youtube.com/@enzzgm"
    },
    {
@@ -1494,7 +1447,7 @@
     "id": "UCZLHroD-bkFnYgCcuyKOsAg",
     "name": "Dzaki Dzakirin",
     "points": 3,
-    "rank": 12,
+    "rank": 13,
     "url": "https://www.youtube.com/@dzakidzakirin-c9y4g"
    },
    {
@@ -1506,7 +1459,7 @@
     "id": "UCQbq_U3hDO-okwlvAePgDiw",
     "name": "Uri Tauri",
     "points": 3,
-    "rank": 13,
+    "rank": 14,
     "url": "https://www.youtube.com/@tauri84"
    },
    {
@@ -1518,7 +1471,7 @@
     "id": "UCiQKdsC7BCCmPhUN_W_4Bzg",
     "name": "muhammad ikhsan",
     "points": 3,
-    "rank": 14,
+    "rank": 15,
     "url": "https://www.youtube.com/@muhammadikhsan-n4d"
    },
    {
@@ -1530,7 +1483,7 @@
     "id": "UCGT3ziILxF_acP9gJfogQ3Q",
     "name": "afif juradi",
     "points": 3,
-    "rank": 15,
+    "rank": 16,
     "url": "https://www.youtube.com/@afifjuradi8743"
    },
    {
@@ -1542,7 +1495,7 @@
     "id": "UCoec-J__XE-tT3YtafkhSeQ",
     "name": "the stars",
     "points": 3,
-    "rank": 16,
+    "rank": 17,
     "url": "https://www.youtube.com/@witriayu-u1o"
    },
    {
@@ -1554,8 +1507,20 @@
     "id": "UCBxxWPx2zsvwnatIEvdkEag",
     "name": "Agung007",
     "points": 3,
-    "rank": 17,
+    "rank": 18,
     "url": "https://www.youtube.com/@agung007-q7e"
+   },
+   {
+    "appearances": 1,
+    "avatar": "https://yt3.ggpht.com/ytc/AIdro_m3yH3CkDYbBlrEro0QnKb_ItobeFHLwKuQcGuP0f6Bn7OoKZ8W5OF5gGcuK2Gkd9LxEg=s88-c-k-c0x00ffffff-no-rj",
+    "best_streak": 1,
+    "firsts": 0,
+    "handle": "@junabayu-v9d",
+    "id": "UCGjpKH92T-nZ2aLh3XL2XaQ",
+    "name": "Juna Bayu",
+    "points": 3,
+    "rank": 19,
+    "url": "https://www.youtube.com/@junabayu-v9d"
    },
    {
     "appearances": 1,
@@ -1566,7 +1531,7 @@
     "id": "UCdBeLfDH4ink3xmXE1ZBdKQ",
     "name": "Lazu Ardi",
     "points": 2,
-    "rank": 18,
+    "rank": 20,
     "url": "https://www.youtube.com/@lazuardi2790"
    },
    {
@@ -1578,7 +1543,7 @@
     "id": "UCLKwL9LGnYQqcP5Loa_sgjw",
     "name": "Tono Hartono",
     "points": 2,
-    "rank": 19,
+    "rank": 21,
     "url": "https://www.youtube.com/@tonohartono-v8v6x"
    },
    {
@@ -1590,7 +1555,7 @@
     "id": "UCI2vnDLromzNEqFi_-onaCw",
     "name": "afnan 4C",
     "points": 2,
-    "rank": 20,
+    "rank": 22,
     "url": "https://www.youtube.com/@afnanxsigma"
    },
    {
@@ -1602,8 +1567,20 @@
     "id": "UCLs6iX8G4CwFw1Ja6ajqrhA",
     "name": "Ruth Malau",
     "points": 2,
-    "rank": 21,
+    "rank": 23,
     "url": "https://www.youtube.com/@ruthmalau-q1z2q"
+   },
+   {
+    "appearances": 1,
+    "avatar": "https://yt3.ggpht.com/74izCsCZcRgn-hyhEm1LXBmQswhLbNT57hPWqF2Zij_JG-7W7y9FJiBrx27isEka7HxGOgbJVQ=s88-c-k-c0x00ffffff-no-rj",
+    "best_streak": 1,
+    "firsts": 0,
+    "handle": "@ak70football",
+    "id": "UC-wDhKHgPEfzf3QrpXoiGPg",
+    "name": "jejaksikancil",
+    "points": 2,
+    "rank": 24,
+    "url": "https://www.youtube.com/@ak70football"
    },
    {
     "appearances": 1,
@@ -1614,7 +1591,7 @@
     "id": "UCwj4muaw7PoEs_EO3ZRTAbA",
     "name": "JohnySukaNaspad",
     "points": 1,
-    "rank": 22,
+    "rank": 25,
     "url": "https://www.youtube.com/@johnrealcuy"
    },
    {
@@ -1626,7 +1603,7 @@
     "id": "UCwEilXl9yh7hTx46nrV57tQ",
     "name": "FAIZAL CHANEL",
     "points": 1,
-    "rank": 23,
+    "rank": 26,
     "url": "https://www.youtube.com/@akufaizal_77662"
    },
    {
@@ -1638,12 +1615,83 @@
     "id": "UCJQtZW-_X7J5u6rfofIK3_g",
     "name": "KTS_GAMES",
     "points": 1,
-    "rank": 24,
+    "rank": 27,
     "url": "https://www.youtube.com/@kts_games"
+   },
+   {
+    "appearances": 1,
+    "avatar": "https://yt3.ggpht.com/ytc/AIdro_mYUyKyCmfs5ALPs0ZdSF2CREATxBhFdbH8IDEMq9k=s88-c-k-c0x00ffffff-no-rj",
+    "best_streak": 1,
+    "firsts": 0,
+    "handle": "@bagussetyadi7984",
+    "id": "UCXD0-lz6THwoumWedwO8pKg",
+    "name": "Bagus Setyadi",
+    "points": 1,
+    "rank": 28,
+    "url": "https://www.youtube.com/@bagussetyadi7984"
    }
   ]
  },
  "recent": [
+  {
+   "closes": "2026-12-08T15:10:18Z",
+   "id": "cnDaG9t5jMc",
+   "published": "2026-12-07T15:10:18Z",
+   "thumb": "https://i.ytimg.com/vi/cnDaG9t5jMc/mqdefault.jpg",
+   "title": "Masih Ingat Kiper AFF 2010 Ini? 🧤🇮🇩",
+   "top": [
+    {
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n6ZBBa_3wssvZ-3uYejR-pYif7bZ3F-sJr33JSyktwwYCCLRkkFCHIjZW7Up1yAzVU4w=s88-c-k-c0x00ffffff-no-rj",
+     "handle": "@ahmadtamis",
+     "id": "UC2L8TgikIUZi3mxjme6yUCA",
+     "name": "Ahmad Tamis",
+     "points": 5,
+     "rank": 1,
+     "time": "2026-12-07T15:29:43Z",
+     "url": "https://www.youtube.com/@ahmadtamis"
+    },
+    {
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lq_ys0z-F8TY71iMY238mtSI7xHTtIfK5xpj_ArOwQ_Y1a86jQgSV_wej4oKrByN5fYQ=s88-c-k-c0x00ffffff-no-rj",
+     "handle": "@dimasanansaputra1810",
+     "id": "UCcnFLtMyhpARJErgltgCYSw",
+     "name": "Dimas Anan saputra",
+     "points": 4,
+     "rank": 2,
+     "time": "2026-12-08T00:29:18Z",
+     "url": "https://www.youtube.com/@dimasanansaputra1810"
+    },
+    {
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m3yH3CkDYbBlrEro0QnKb_ItobeFHLwKuQcGuP0f6Bn7OoKZ8W5OF5gGcuK2Gkd9LxEg=s88-c-k-c0x00ffffff-no-rj",
+     "handle": "@junabayu-v9d",
+     "id": "UCGjpKH92T-nZ2aLh3XL2XaQ",
+     "name": "Juna Bayu",
+     "points": 3,
+     "rank": 3,
+     "time": "2026-12-08T03:08:06Z",
+     "url": "https://www.youtube.com/@junabayu-v9d"
+    },
+    {
+     "avatar": "https://yt3.ggpht.com/74izCsCZcRgn-hyhEm1LXBmQswhLbNT57hPWqF2Zij_JG-7W7y9FJiBrx27isEka7HxGOgbJVQ=s88-c-k-c0x00ffffff-no-rj",
+     "handle": "@ak70football",
+     "id": "UC-wDhKHgPEfzf3QrpXoiGPg",
+     "name": "jejaksikancil",
+     "points": 2,
+     "rank": 4,
+     "time": "2026-12-08T05:57:13Z",
+     "url": "https://www.youtube.com/@ak70football"
+    },
+    {
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mYUyKyCmfs5ALPs0ZdSF2CREATxBhFdbH8IDEMq9k=s88-c-k-c0x00ffffff-no-rj",
+     "handle": "@bagussetyadi7984",
+     "id": "UCXD0-lz6THwoumWedwO8pKg",
+     "name": "Bagus Setyadi",
+     "points": 1,
+     "rank": 5,
+     "time": "2026-12-08T07:14:57Z",
+     "url": "https://www.youtube.com/@bagussetyadi7984"
+    }
+   ]
+  },
   {
    "closes": "2026-12-07T16:10:01Z",
    "id": "m3ZMaB83YtA",
@@ -2023,65 +2071,6 @@
    "thumb": "https://i.ytimg.com/vi/J1fA8Q5NVyo/mqdefault.jpg",
    "title": "Kisah Kelam Timnas Indonesia Menjelang Asian Games 1962 | Skandal Suap 1962",
    "top": []
-  },
-  {
-   "closes": "2026-11-29T04:30:33Z",
-   "id": "1EoxR9kJ4zs",
-   "published": "2026-11-28T04:30:33Z",
-   "thumb": "https://i.ytimg.com/vi/1EoxR9kJ4zs/mqdefault.jpg",
-   "title": "Pergi di Usia 26, Nomornya Abadi di Surabaya",
-   "top": [
-    {
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n-ipYGNyWfz12ONyTS5rSab8KjOyO2zchxWqeHFrPUeLIIa2HS4OmlreGaAFKDd_6j1g=s88-c-k-c0x00ffffff-no-rj",
-     "handle": "@sayedalif-y6m",
-     "id": "UCw9vJ7r92RI5scv7Z2Ky1Ow",
-     "name": "Sayed alif",
-     "points": 5,
-     "rank": 1,
-     "time": "2026-11-28T04:39:14Z",
-     "url": "https://www.youtube.com/@sayedalif-y6m"
-    },
-    {
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m8XKHqSWkWTWqWfEqmk_VKzILNNjD_Lzb82OiQOJGQrEQgbhrNF_TgQFrd7LuMlqJAqQ=s88-c-k-c0x00ffffff-no-rj",
-     "handle": "@simahsimah3211",
-     "id": "UCphvIc9CFEoPcnZLbsvxznQ",
-     "name": "Simah Simah",
-     "points": 4,
-     "rank": 2,
-     "time": "2026-11-28T10:43:27Z",
-     "url": "https://www.youtube.com/@simahsimah3211"
-    },
-    {
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lA7jr0LZvBQFLmBc7jijnVjyoazsJEdCveoYk4bFvSLqy3mJRIVzhAwp7IKIkTOUTl9A=s88-c-k-c0x00ffffff-no-rj",
-     "handle": "@sahrularifilham4058",
-     "id": "UCX1F6iOREWF5Awy92o3MPpw",
-     "name": "Sahrul Arif ilham",
-     "points": 3,
-     "rank": 3,
-     "time": "2026-11-28T13:52:52Z",
-     "url": "https://www.youtube.com/@sahrularifilham4058"
-    },
-    {
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kXORfZuEp_lOgZIIurZSAxaKbEkEEK6Y8Pd354JrT0kfB-maFfTUMYCPOgFz0h50ijeg=s88-c-k-c0x00ffffff-no-rj",
-     "handle": "@yudiprasetyo4581",
-     "id": "UC41jNYw-NHlabNIc7xRTeBA",
-     "name": "yudi Prasetyo",
-     "points": 2,
-     "rank": 4,
-     "time": "2026-11-28T15:46:05Z",
-     "url": "https://www.youtube.com/@yudiprasetyo4581"
-    },
-    {
-     "avatar": "https://yt3.ggpht.com/hevOk2yn_koM60Al4PAUQUXwUEg_pkUXvK26FYUmXtFwlwI4n_8iWFw246rlShUj046yXfJLvA=s88-c-k-c0x00ffffff-no-rj",
-     "handle": "@adjiesakabestari2059",
-     "id": "UCGqDANEiFIdeSiMNTxjoESg",
-     "name": "Adjie Saka Bestari",
-     "points": 1,
-     "rank": 5,
-     "time": "2026-11-28T22:46:55Z",
-     "url": "https://www.youtube.com/@adjiesakabestari2059"
-    }
-   ]
   }
  ],
  "rules": {
@@ -2096,7 +2085,7 @@
   "window_hours": 24
  },
  "totals": {
-  "people": 90,
-  "videos": 43
+  "people": 93,
+  "videos": 44
  }
 }
