@@ -608,7 +608,7 @@
   "title": "Garunesia",
   "url": "https://www.youtube.com/@garunesia"
  },
- "generated_at": "2026-12-09T23:22:55Z",
+ "generated_at": "2026-12-10T05:58:35Z",
  "live": [
   {
    "closes": "2026-12-10T12:25:09Z",
@@ -646,6 +646,26 @@
      "rank": 3,
      "time": "2026-12-09T22:59:47Z",
      "url": "http://www.youtube.com/@fitrinuril1504"
+    },
+    {
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lO1bg78qyz0HR_ZIH8s5qeSfzYr9fVSd1DukOaqgMnQ42rwYpPYWufcdbL9Z9Zby0O7g=s48-c-k-c0x00ffffff-no-rj",
+     "handle": "@AlbaraAlfattah",
+     "id": "UCTcolkjYWYOQKuh-tOEuQDw",
+     "name": "AlbaraAlfattah",
+     "points": 2,
+     "rank": 4,
+     "time": "2026-12-10T04:26:58Z",
+     "url": "http://www.youtube.com/@AlbaraAlfattah"
+    },
+    {
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kto1X14kHOaRRV-Ll7y5DcHzTqyq4oUAdpeaJ50CNvY9bC=s48-c-k-c0x00ffffff-no-rj",
+     "handle": "@gwensyareefa3511",
+     "id": "UC4J2sDToAmTHNnh7Hwl4PlA",
+     "name": "gwensyareefa3511",
+     "points": 1,
+     "rank": 5,
+     "time": "2026-12-10T05:54:05Z",
+     "url": "http://www.youtube.com/@gwensyareefa3511"
     }
    ]
   }
