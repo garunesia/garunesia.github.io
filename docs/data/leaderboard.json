@@ -608,7 +608,7 @@
   "title": "Garunesia",
   "url": "https://www.youtube.com/@garunesia"
  },
- "generated_at": "2026-12-10T16:52:29Z",
+ "generated_at": "2026-12-10T18:40:22Z",
  "live": [
   {
    "closes": "2026-12-11T16:30:13Z",
@@ -616,7 +616,18 @@
    "published": "2026-12-10T16:30:13Z",
    "thumb": "https://i.ytimg.com/vi/QUEPRiJQLYw/mqdefault.jpg",
    "title": "Shin Tae-yong vs John Herdman: Siapa Pelatih Terbaik Timnas Indonesia?",
-   "top": []
+   "top": [
+    {
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n6ZBBa_3wssvZ-3uYejR-pYif7bZ3F-sJr33JSyktwwYCCLRkkFCHIjZW7Up1yAzVU4w=s88-c-k-c0x00ffffff-no-rj",
+     "handle": "@ahmadtamis",
+     "id": "UC2L8TgikIUZi3mxjme6yUCA",
+     "name": "Ahmad Tamis",
+     "points": 5,
+     "rank": 1,
+     "time": "2026-12-10T17:00:25Z",
+     "url": "https://www.youtube.com/@ahmadtamis"
+    }
+   ]
   }
  ],
  "months": {
