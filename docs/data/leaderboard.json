@@ -608,7 +608,7 @@
   "title": "Garunesia",
   "url": "https://www.youtube.com/@garunesia"
  },
- "generated_at": "2026-12-11T12:40:20Z",
+ "generated_at": "2026-12-11T14:57:33Z",
  "live": [
   {
    "closes": "2026-12-12T11:30:17Z",
@@ -646,6 +646,26 @@
      "rank": 3,
      "time": "2026-12-11T12:09:57Z",
      "url": "https://www.youtube.com/@ak70football"
+    },
+    {
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n6ZBBa_3wssvZ-3uYejR-pYif7bZ3F-sJr33JSyktwwYCCLRkkFCHIjZW7Up1yAzVU4w=s48-c-k-c0x00ffffff-no-rj",
+     "handle": "@AgamAlvaro-c5u",
+     "id": "UCwnL0NYBfU2YEbsEhAGRcYA",
+     "name": "AgamAlvaro-c5u",
+     "points": 2,
+     "rank": 4,
+     "time": "2026-12-11T13:56:19Z",
+     "url": "http://www.youtube.com/@AgamAlvaro-c5u"
+    },
+    {
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nX6uF4gU8Lo_Uy7QCzyRLukJBUW3LQtAg2LFIdS9uk3TzTi81ldpp-mp8bVl_n17DE1Q=s48-c-k-c0x00ffffff-no-rj",
+     "handle": "@etikyk686",
+     "id": "UCHeN5CW3AZHDnNlqRcwZf9A",
+     "name": "etikyk686",
+     "points": 1,
+     "rank": 5,
+     "time": "2026-12-11T14:14:28Z",
+     "url": "http://www.youtube.com/@etikyk686"
     }
    ]
   },
