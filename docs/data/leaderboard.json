@@ -608,7 +608,7 @@
   "title": "Garunesia",
   "url": "https://www.youtube.com/@garunesia"
  },
- "generated_at": "2026-12-10T18:40:22Z",
+ "generated_at": "2026-12-11T02:58:38Z",
  "live": [
   {
    "closes": "2026-12-11T16:30:13Z",
@@ -626,6 +626,26 @@
      "rank": 1,
      "time": "2026-12-10T17:00:25Z",
      "url": "https://www.youtube.com/@ahmadtamis"
+    },
+    {
+     "avatar": "https://yt3.ggpht.com/qrQkqI537BV9WzpfEDsCjQSQ12XI7BhWfSOoWklodlVRHZErx7zgro2QbhhVIPUV2m5rXOvh9i8=s48-c-k-c0x00ffffff-no-rj",
+     "handle": "@josjunlgaming3123",
+     "id": "UCA5yIVZWTBGA5_UxW2CVumA",
+     "name": "josjunlgaming3123",
+     "points": 4,
+     "rank": 2,
+     "time": "2026-12-11T00:40:53Z",
+     "url": "http://www.youtube.com/@josjunlgaming3123"
+    },
+    {
+     "avatar": "https://yt3.ggpht.com/IwdcrhRQq7tuKmX01AqUUhIumSf-FjeFfQuWN60DYMvdTZVgtrc3bhvXwec2XqUzlUR3SIGY=s48-c-k-c0x00ffffff-no-rj",
+     "handle": "@GrayGanteng_id",
+     "id": "UCf6_ez65g9hCWyfzKIlFImg",
+     "name": "GrayGanteng_id",
+     "points": 3,
+     "rank": 3,
+     "time": "2026-12-11T01:59:11Z",
+     "url": "http://www.youtube.com/@GrayGanteng_id"
     }
    ]
   }
