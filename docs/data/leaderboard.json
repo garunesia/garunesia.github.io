@@ -608,7 +608,7 @@
   "title": "Garunesia",
   "url": "https://www.youtube.com/@garunesia"
  },
- "generated_at": "2026-12-12T13:38:04Z",
+ "generated_at": "2026-12-12T15:21:32Z",
  "live": [
   {
    "closes": "2026-12-13T11:40:30Z",
@@ -626,6 +626,36 @@
      "rank": 1,
      "time": "2026-12-12T13:18:58Z",
      "url": "http://www.youtube.com/@IisDiana-h2n"
+    },
+    {
+     "avatar": "https://yt3.ggpht.com/dT1r6hqM5DO7n7Hb0XaLj2XKV9yh0D90tSN1QYFWZWNIV_uDiMmc_mm022d23VrKjB11C-ewoA=s48-c-k-c0x00ffffff-no-rj",
+     "handle": "@xXeraphGaming",
+     "id": "UC-ROZdMBQizQ4VkX6VIoVpQ",
+     "name": "xXeraphGaming",
+     "points": 4,
+     "rank": 2,
+     "time": "2026-12-12T14:17:46Z",
+     "url": "http://www.youtube.com/@xXeraphGaming"
+    },
+    {
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kVt-2KnstlTCEKQNERtFu1r0nkoGfCbDaBeHqzzAeOW6FjInY1ji4XDCDXS_eKGhY0Pw=s48-c-k-c0x00ffffff-no-rj",
+     "handle": "@Rehuelrise17",
+     "id": "UCAiF6sMn6fMOcB8bRHasaUA",
+     "name": "Rehuelrise17",
+     "points": 3,
+     "rank": 3,
+     "time": "2026-12-12T14:44:46Z",
+     "url": "http://www.youtube.com/@Rehuelrise17"
+    },
+    {
+     "avatar": "https://yt3.ggpht.com/oLGuLIixt0WAF02NMXoU5pad5Qt4k1UIBtIQaassvBPrnGwlQS1N5U2iMCtzzf2H-Qkelwdd=s48-c-k-c0x00ffffff-no-rj",
+     "handle": "@talltaall",
+     "id": "UCoGSNg_y22ebntlMYH8b09Q",
+     "name": "talltaall",
+     "points": 2,
+     "rank": 4,
+     "time": "2026-12-12T15:00:07Z",
+     "url": "http://www.youtube.com/@talltaall"
     }
    ]
   }
