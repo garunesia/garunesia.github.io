@@ -608,7 +608,7 @@
   "title": "Garunesia",
   "url": "https://www.youtube.com/@garunesia"
  },
- "generated_at": "2026-12-14T12:59:27Z",
+ "generated_at": "2026-12-14T15:10:47Z",
  "live": [
   {
    "closes": "2026-12-15T12:40:17Z",
@@ -616,7 +616,18 @@
    "published": "2026-12-14T12:40:17Z",
    "thumb": "https://i.ytimg.com/vi/RItjrX1VzrM/mqdefault.jpg",
    "title": "Tipe Suporter Timnas yang Pasti Ada di Rumahmu! Part 1",
-   "top": []
+   "top": [
+    {
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_njGmxKfoPrBMaI_BcpyasarYRb-fAoAoQbz4AUVTUbPx-Uvg-WVnjh5erCqOgSOACzYA=s48-c-k-c0x00ffffff-no-rj",
+     "handle": "@KrooKrii",
+     "id": "UC2KRgAW3RHvJ0mbHGpy7_lw",
+     "name": "KrooKrii",
+     "points": 5,
+     "rank": 1,
+     "time": "2026-12-14T13:28:32Z",
+     "url": "http://www.youtube.com/@KrooKrii"
+    }
+   ]
   }
  ],
  "months": {
