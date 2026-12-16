@@ -608,17 +608,8 @@
   "title": "Garunesia",
   "url": "https://www.youtube.com/@garunesia"
  },
- "generated_at": "2026-12-15T15:51:01Z",
- "live": [
-  {
-   "closes": "2026-12-16T14:45:15Z",
-   "id": "RD878MQH2PU",
-   "published": "2026-12-15T14:45:15Z",
-   "thumb": "https://i.ytimg.com/vi/RD878MQH2PU/mqdefault.jpg",
-   "title": "Jay Idzes Dulu Bukan Bek? Ini 5 Fakta Uniknya!",
-   "top": []
-  }
- ],
+ "generated_at": "2026-12-16T15:02:46Z",
+ "live": [],
  "months": {
   "2026-10": [
    {
@@ -1781,6 +1772,14 @@
  },
  "recent": [
   {
+   "closes": "2026-12-16T14:45:15Z",
+   "id": "RD878MQH2PU",
+   "published": "2026-12-15T14:45:15Z",
+   "thumb": "https://i.ytimg.com/vi/RD878MQH2PU/mqdefault.jpg",
+   "title": "Jay Idzes Dulu Bukan Bek? Ini 5 Fakta Uniknya!",
+   "top": []
+  },
+  {
    "closes": "2026-12-15T12:40:17Z",
    "id": "RItjrX1VzrM",
    "published": "2026-12-14T12:40:17Z",
@@ -2240,65 +2239,6 @@
      "url": "https://www.youtube.com/@akufaizal_77662"
     }
    ]
-  },
-  {
-   "closes": "2026-12-05T12:30:21Z",
-   "id": "ALAlsIYdWLI",
-   "published": "2026-12-04T12:30:21Z",
-   "thumb": "https://i.ytimg.com/vi/ALAlsIYdWLI/mqdefault.jpg",
-   "title": "Maarten Paes vs Emil Audero: Siapa Kiper Terbaik?",
-   "top": [
-    {
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lAnWXoQXSpNvvE_AcXpQWRgZhKkSFf1lxmhyOMabzmig_ZscSfbTZuInp2bg4XYctXVg=s88-c-k-c0x00ffffff-no-rj",
-     "handle": "@yosualionel-x5k",
-     "id": "UCGzaUi9h8SdDNUhxsWLwwMg",
-     "name": "Yosua Lionel",
-     "points": 5,
-     "rank": 1,
-     "time": "2026-12-04T13:05:24Z",
-     "url": "https://www.youtube.com/@yosualionel-x5k"
-    },
-    {
-     "avatar": "https://yt3.ggpht.com/BX5vMz19cz-lYMRsC8xtbiIOou3lZkksZuDO3UmhRQo8S3XJo3q99ktQMvpZMZcRNvyMLV7m=s88-c-k-c0x00ffffff-no-rj",
-     "handle": "@bangbakti-n9r",
-     "id": "UC_9g3mpMXpIWqueAvnWzdCQ",
-     "name": "Rama kaki patah ",
-     "points": 4,
-     "rank": 2,
-     "time": "2026-12-04T14:12:52Z",
-     "url": "https://www.youtube.com/@bangbakti-n9r"
-    },
-    {
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mn78eDwZSGlGv4BEeHUjAdRfT4W0_AZhXls7Iii5zUBg=s88-c-k-c0x00ffffff-no-rj",
-     "handle": "@afifjuradi8743",
-     "id": "UCGT3ziILxF_acP9gJfogQ3Q",
-     "name": "afif juradi",
-     "points": 3,
-     "rank": 3,
-     "time": "2026-12-04T22:00:37Z",
-     "url": "https://www.youtube.com/@afifjuradi8743"
-    },
-    {
-     "avatar": "https://yt3.ggpht.com/5w0Y1kWYfMsprdAKxk3H1LCqszSmW4A4F7hUfB_W1KLbT41aKgyZBH-K5dkBsjIxj6SXGpLwrw=s88-c-k-c0x00ffffff-no-rj",
-     "handle": "@afnanxsigma",
-     "id": "UCI2vnDLromzNEqFi_-onaCw",
-     "name": "afnan 4C",
-     "points": 2,
-     "rank": 4,
-     "time": "2026-12-04T22:25:45Z",
-     "url": "https://www.youtube.com/@afnanxsigma"
-    },
-    {
-     "avatar": "https://yt3.ggpht.com/ziT6sW8z-s5oNgxDjkeeMpGF4wXEa5SaGwfHnP7AAK4TKcXHjgCsNt7ZD37nabq_GlKjAql6AZA=s88-c-k-c0x00ffffff-no-rj",
-     "handle": "@johnrealcuy",
-     "id": "UCwj4muaw7PoEs_EO3ZRTAbA",
-     "name": "JohnySukaNaspad",
-     "points": 1,
-     "rank": 5,
-     "time": "2026-12-04T22:33:13Z",
-     "url": "https://www.youtube.com/@johnrealcuy"
-    }
-   ]
   }
  ],
  "rules": {
@@ -2314,6 +2254,6 @@
  },
  "totals": {
   "people": 107,
-  "videos": 49
+  "videos": 50
  }
 }
