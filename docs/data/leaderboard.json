@@ -608,8 +608,17 @@
   "title": "Garunesia",
   "url": "https://www.youtube.com/@garunesia"
  },
- "generated_at": "2026-12-18T20:50:04Z",
- "live": [],
+ "generated_at": "2026-12-19T04:52:24Z",
+ "live": [
+  {
+   "closes": "2026-12-20T04:30:01Z",
+   "id": "UGHIdAGpCDI",
+   "published": "2026-12-19T04:30:01Z",
+   "thumb": "https://i.ytimg.com/vi/UGHIdAGpCDI/mqdefault.jpg",
+   "title": "Si Gareng, Pembobol Gawang Werder Bremen!",
+   "top": []
+  }
+ ],
  "months": {
   "2026-10": [
    {
