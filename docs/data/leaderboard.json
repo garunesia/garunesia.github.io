@@ -608,7 +608,7 @@
   "title": "Garunesia",
   "url": "https://www.youtube.com/@garunesia"
  },
- "generated_at": "2026-12-19T04:52:24Z",
+ "generated_at": "2026-12-19T09:49:29Z",
  "live": [
   {
    "closes": "2026-12-20T04:30:01Z",
@@ -616,7 +616,18 @@
    "published": "2026-12-19T04:30:01Z",
    "thumb": "https://i.ytimg.com/vi/UGHIdAGpCDI/mqdefault.jpg",
    "title": "Si Gareng, Pembobol Gawang Werder Bremen!",
-   "top": []
+   "top": [
+    {
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mA5iYFWQWr-erQfOrpRSPi7uAL1ykOBKRSbPBDp88Z1xyBT7Je5IKp6_AckwgwsDEc-Q=s88-c-k-c0x00ffffff-no-rj",
+     "handle": "@syukurganteng-y1f",
+     "id": "UCk2hS7nBR9uT7zpwz3EnMcg",
+     "name": "Syukur Ganteng",
+     "points": 5,
+     "rank": 1,
+     "time": "2026-12-19T08:52:42Z",
+     "url": "https://www.youtube.com/@syukurganteng-y1f"
+    }
+   ]
   }
  ],
  "months": {
