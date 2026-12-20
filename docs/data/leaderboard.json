@@ -38,6 +38,18 @@
   },
   {
    "appearances": 4,
+   "avatar": "https://yt3.ggpht.com/ytc/AIdro_mA5iYFWQWr-erQfOrpRSPi7uAL1ykOBKRSbPBDp88Z1xyBT7Je5IKp6_AckwgwsDEc-Q=s88-c-k-c0x00ffffff-no-rj",
+   "best_streak": 1,
+   "firsts": 1,
+   "handle": "@syukurganteng-y1f",
+   "id": "UCk2hS7nBR9uT7zpwz3EnMcg",
+   "name": "Syukur Ganteng",
+   "points": 13,
+   "rank": 4,
+   "url": "https://www.youtube.com/@syukurganteng-y1f"
+  },
+  {
+   "appearances": 4,
    "avatar": "https://yt3.ggpht.com/ytc/AIdro_lA7jr0LZvBQFLmBc7jijnVjyoazsJEdCveoYk4bFvSLqy3mJRIVzhAwp7IKIkTOUTl9A=s88-c-k-c0x00ffffff-no-rj",
    "best_streak": 1,
    "firsts": 1,
@@ -45,7 +57,7 @@
    "id": "UCX1F6iOREWF5Awy92o3MPpw",
    "name": "Sahrul Arif ilham",
    "points": 13,
-   "rank": 4,
+   "rank": 5,
    "url": "https://www.youtube.com/@sahrularifilham4058"
   },
   {
@@ -57,20 +69,8 @@
    "id": "UCGzaUi9h8SdDNUhxsWLwwMg",
    "name": "Yosua Lionel",
    "points": 10,
-   "rank": 5,
-   "url": "https://www.youtube.com/@yosualionel-x5k"
-  },
-  {
-   "appearances": 3,
-   "avatar": "https://yt3.ggpht.com/ytc/AIdro_mA5iYFWQWr-erQfOrpRSPi7uAL1ykOBKRSbPBDp88Z1xyBT7Je5IKp6_AckwgwsDEc-Q=s88-c-k-c0x00ffffff-no-rj",
-   "best_streak": 1,
-   "firsts": 0,
-   "handle": "@syukurganteng-y1f",
-   "id": "UCk2hS7nBR9uT7zpwz3EnMcg",
-   "name": "Syukur Ganteng",
-   "points": 8,
    "rank": 6,
-   "url": "https://www.youtube.com/@syukurganteng-y1f"
+   "url": "https://www.youtube.com/@yosualionel-x5k"
   },
   {
    "appearances": 2,
@@ -608,28 +608,8 @@
   "title": "Garunesia",
   "url": "https://www.youtube.com/@garunesia"
  },
- "generated_at": "2026-12-19T13:50:29Z",
- "live": [
-  {
-   "closes": "2026-12-20T04:30:01Z",
-   "id": "UGHIdAGpCDI",
-   "published": "2026-12-19T04:30:01Z",
-   "thumb": "https://i.ytimg.com/vi/UGHIdAGpCDI/mqdefault.jpg",
-   "title": "Si Gareng, Pembobol Gawang Werder Bremen!",
-   "top": [
-    {
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mA5iYFWQWr-erQfOrpRSPi7uAL1ykOBKRSbPBDp88Z1xyBT7Je5IKp6_AckwgwsDEc-Q=s88-c-k-c0x00ffffff-no-rj",
-     "handle": "@syukurganteng-y1f",
-     "id": "UCk2hS7nBR9uT7zpwz3EnMcg",
-     "name": "Syukur Ganteng",
-     "points": 5,
-     "rank": 1,
-     "time": "2026-12-19T08:52:42Z",
-     "url": "https://www.youtube.com/@syukurganteng-y1f"
-    }
-   ]
-  }
- ],
+ "generated_at": "2026-12-20T04:52:34Z",
+ "live": [],
  "months": {
   "2026-10": [
    {
@@ -1285,6 +1265,18 @@
     "url": "https://www.youtube.com/@fansbentengnusantara"
    },
    {
+    "appearances": 2,
+    "avatar": "https://yt3.ggpht.com/ytc/AIdro_mA5iYFWQWr-erQfOrpRSPi7uAL1ykOBKRSbPBDp88Z1xyBT7Je5IKp6_AckwgwsDEc-Q=s88-c-k-c0x00ffffff-no-rj",
+    "best_streak": 1,
+    "firsts": 1,
+    "handle": "@syukurganteng-y1f",
+    "id": "UCk2hS7nBR9uT7zpwz3EnMcg",
+    "name": "Syukur Ganteng",
+    "points": 9,
+    "rank": 4,
+    "url": "https://www.youtube.com/@syukurganteng-y1f"
+   },
+   {
     "appearances": 1,
     "avatar": "https://yt3.ggpht.com/gJ3erKn6ZFQh1b953ZBTzwylkL2HBJQlOps5tfohVTmkct26qwuP8o3j6FEH6LXNlfpUk9zksg=s88-c-k-c0x00ffffff-no-rj",
     "best_streak": 1,
@@ -1293,7 +1285,7 @@
     "id": "UCfJrCrwlfFS1FvXUpz7xIXw",
     "name": "HAFIZH_CCVLK",
     "points": 5,
-    "rank": 4,
+    "rank": 5,
     "url": "https://www.youtube.com/@hafizhccv"
    },
    {
@@ -1305,7 +1297,7 @@
     "id": "UCw9vJ7r92RI5scv7Z2Ky1Ow",
     "name": "Sayed alif",
     "points": 5,
-    "rank": 5,
+    "rank": 6,
     "url": "https://www.youtube.com/@sayedalif-y6m"
    },
    {
@@ -1317,7 +1309,7 @@
     "id": "UCj-dwzw68jhiDNvoe4PW6yw",
     "name": "GHANI VLOG",
     "points": 5,
-    "rank": 6,
+    "rank": 7,
     "url": "https://www.youtube.com/@ghani-k9p"
    },
    {
@@ -1329,7 +1321,7 @@
     "id": "UCwyfLvhONF9KU7V25aPEqqg",
     "name": "Hayati Nupus",
     "points": 5,
-    "rank": 7,
+    "rank": 8,
     "url": "https://www.youtube.com/@hayatinupus8443"
    },
    {
@@ -1341,7 +1333,7 @@
     "id": "UC0CFSqfOuqvo1SQBRlkFOGw",
     "name": "Nia Kartikasari",
     "points": 5,
-    "rank": 8,
+    "rank": 9,
     "url": "https://www.youtube.com/@niakartikasari-o7q"
    },
    {
@@ -1353,7 +1345,7 @@
     "id": "UCGeETM7-L-gAEYW2pOrvHaA",
     "name": "Iis Diana",
     "points": 5,
-    "rank": 9,
+    "rank": 10,
     "url": "https://www.youtube.com/@iisdiana-h2n"
    },
    {
@@ -1365,7 +1357,7 @@
     "id": "UC2KRgAW3RHvJ0mbHGpy7_lw",
     "name": "Kroo Krii",
     "points": 5,
-    "rank": 10,
+    "rank": 11,
     "url": "https://www.youtube.com/@krookrii"
    },
    {
@@ -1377,20 +1369,8 @@
     "id": "UCp-2DpfhN0hp1Kx1ERDdruw",
     "name": "jeni 13",
     "points": 4,
-    "rank": 11,
-    "url": "https://www.youtube.com/@jeni1321"
-   },
-   {
-    "appearances": 1,
-    "avatar": "https://yt3.ggpht.com/ytc/AIdro_mA5iYFWQWr-erQfOrpRSPi7uAL1ykOBKRSbPBDp88Z1xyBT7Je5IKp6_AckwgwsDEc-Q=s88-c-k-c0x00ffffff-no-rj",
-    "best_streak": 1,
-    "firsts": 0,
-    "handle": "@syukurganteng-y1f",
-    "id": "UCk2hS7nBR9uT7zpwz3EnMcg",
-    "name": "Syukur Ganteng",
-    "points": 4,
     "rank": 12,
-    "url": "https://www.youtube.com/@syukurganteng-y1f"
+    "url": "https://www.youtube.com/@jeni1321"
    },
    {
     "appearances": 1,
@@ -1791,6 +1771,25 @@
   ]
  },
  "recent": [
+  {
+   "closes": "2026-12-20T04:30:01Z",
+   "id": "UGHIdAGpCDI",
+   "published": "2026-12-19T04:30:01Z",
+   "thumb": "https://i.ytimg.com/vi/UGHIdAGpCDI/mqdefault.jpg",
+   "title": "Si Gareng, Pembobol Gawang Werder Bremen!",
+   "top": [
+    {
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mA5iYFWQWr-erQfOrpRSPi7uAL1ykOBKRSbPBDp88Z1xyBT7Je5IKp6_AckwgwsDEc-Q=s88-c-k-c0x00ffffff-no-rj",
+     "handle": "@syukurganteng-y1f",
+     "id": "UCk2hS7nBR9uT7zpwz3EnMcg",
+     "name": "Syukur Ganteng",
+     "points": 5,
+     "rank": 1,
+     "time": "2026-12-19T08:52:42Z",
+     "url": "https://www.youtube.com/@syukurganteng-y1f"
+    }
+   ]
+  },
   {
    "closes": "2026-12-16T14:45:15Z",
    "id": "RD878MQH2PU",
@@ -2200,65 +2199,6 @@
      "url": "https://www.youtube.com/@kts_games"
     }
    ]
-  },
-  {
-   "closes": "2026-12-06T13:45:37Z",
-   "id": "iowTCLaSKBA",
-   "published": "2026-12-05T13:45:37Z",
-   "thumb": "https://i.ytimg.com/vi/iowTCLaSKBA/mqdefault.jpg",
-   "title": "Kisah Sang Profesor Lini Tengah Garuda!",
-   "top": [
-    {
-     "avatar": "https://yt3.ggpht.com/El31f7mRKmlmj5ryVnGvdJhivn3E57K2pDkoFE6TQBUdZtxkecD5uJHHU99c6PWrfbc5or1J3g=s88-c-k-c0x00ffffff-no-rj",
-     "handle": "@ghani-k9p",
-     "id": "UCj-dwzw68jhiDNvoe4PW6yw",
-     "name": "GHANI VLOG",
-     "points": 5,
-     "rank": 1,
-     "time": "2026-12-05T14:16:21Z",
-     "url": "https://www.youtube.com/@ghani-k9p"
-    },
-    {
-     "avatar": "https://yt3.ggpht.com/8ZZPiqwI-ZP0UgTkAITOLYvfZRIC888WHtgAjnklgqsvrKES0W1yIXNfwBYZoIKxVpq7PNOy4Q=s88-c-k-c0x00ffffff-no-rj",
-     "handle": "@jundanfadhil",
-     "id": "UCzDJBsRz7v1PGTse26Mmdqg",
-     "name": "Jundan Fadhil",
-     "points": 4,
-     "rank": 2,
-     "time": "2026-12-05T14:23:55Z",
-     "url": "https://www.youtube.com/@jundanfadhil"
-    },
-    {
-     "avatar": "https://yt3.ggpht.com/_YQUNo9VUqXT1Yu21_flw2Ib2WIEi77to2Ir0k00MZkqlPUQUzWWszSwmWl6bEC7sKxdg6Zz5wY=s88-c-k-c0x00ffffff-no-rj",
-     "handle": "@witriayu-u1o",
-     "id": "UCoec-J__XE-tT3YtafkhSeQ",
-     "name": "the stars",
-     "points": 3,
-     "rank": 3,
-     "time": "2026-12-05T15:03:51Z",
-     "url": "https://www.youtube.com/@witriayu-u1o"
-    },
-    {
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lawf9yWTQpDKE0MLo3587nhlwH_ppxDQse0Bw_-WWV25kHUsQnoRSTBnBBFdxj69wZBg=s88-c-k-c0x00ffffff-no-rj",
-     "handle": "@ruthmalau-q1z2q",
-     "id": "UCLs6iX8G4CwFw1Ja6ajqrhA",
-     "name": "Ruth Malau",
-     "points": 2,
-     "rank": 4,
-     "time": "2026-12-05T23:11:02Z",
-     "url": "https://www.youtube.com/@ruthmalau-q1z2q"
-    },
-    {
-     "avatar": "https://yt3.ggpht.com/uCbZeXfmWDqwRCctNJ6VnZpe9bA-6oW5cXiW9UhQLEHYeB9cvqf-lEc6JXfe2fLe0GrFONBJ=s88-c-k-c0x00ffffff-no-rj",
-     "handle": "@akufaizal_77662",
-     "id": "UCwEilXl9yh7hTx46nrV57tQ",
-     "name": "FAIZAL CHANEL",
-     "points": 1,
-     "rank": 5,
-     "time": "2026-12-06T08:17:57Z",
-     "url": "https://www.youtube.com/@akufaizal_77662"
-    }
-   ]
   }
  ],
  "rules": {
@@ -2274,6 +2214,6 @@
  },
  "totals": {
   "people": 107,
-  "videos": 50
+  "videos": 51
  }
 }
