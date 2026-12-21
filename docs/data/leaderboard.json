@@ -608,17 +608,8 @@
   "title": "Garunesia",
   "url": "https://www.youtube.com/@garunesia"
  },
- "generated_at": "2026-12-20T10:45:36Z",
- "live": [
-  {
-   "closes": "2026-12-21T10:30:04Z",
-   "id": "uW9eImAEEHk",
-   "published": "2026-12-20T10:30:04Z",
-   "thumb": "https://i.ytimg.com/vi/uW9eImAEEHk/mqdefault.jpg",
-   "title": "Thom Haye vs Ivar Jenner: Siapa Gelandang Terbaik Garuda?",
-   "top": []
-  }
- ],
+ "generated_at": "2026-12-21T19:01:24Z",
+ "live": [],
  "months": {
   "2026-10": [
    {
@@ -1781,6 +1772,14 @@
  },
  "recent": [
   {
+   "closes": "2026-12-21T10:30:04Z",
+   "id": "uW9eImAEEHk",
+   "published": "2026-12-20T10:30:04Z",
+   "thumb": "https://i.ytimg.com/vi/uW9eImAEEHk/mqdefault.jpg",
+   "title": "Thom Haye vs Ivar Jenner: Siapa Gelandang Terbaik Garuda?",
+   "top": []
+  },
+  {
    "closes": "2026-12-20T04:30:01Z",
    "id": "UGHIdAGpCDI",
    "published": "2026-12-19T04:30:01Z",
@@ -2149,65 +2148,6 @@
      "url": "https://www.youtube.com/@bagussetyadi7984"
     }
    ]
-  },
-  {
-   "closes": "2026-12-07T16:10:01Z",
-   "id": "m3ZMaB83YtA",
-   "published": "2026-12-06T16:10:01Z",
-   "thumb": "https://i.ytimg.com/vi/m3ZMaB83YtA/mqdefault.jpg",
-   "title": "Mitchell Baker vs Ole Romeny: Siapa Striker Terbaik?",
-   "top": [
-    {
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mNyBETDzyrqvlWuiUjdLuPgjN7XWPmEFHUiOcQAOv-s28=s88-c-k-c0x00ffffff-no-rj",
-     "handle": "@hayatinupus8443",
-     "id": "UCwyfLvhONF9KU7V25aPEqqg",
-     "name": "Hayati Nupus",
-     "points": 5,
-     "rank": 1,
-     "time": "2026-12-06T17:22:13Z",
-     "url": "https://www.youtube.com/@hayatinupus8443"
-    },
-    {
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n6ZBBa_3wssvZ-3uYejR-pYif7bZ3F-sJr33JSyktwwYCCLRkkFCHIjZW7Up1yAzVU4w=s88-c-k-c0x00ffffff-no-rj",
-     "handle": "@ahmadtamis",
-     "id": "UC2L8TgikIUZi3mxjme6yUCA",
-     "name": "Ahmad Tamis",
-     "points": 4,
-     "rank": 2,
-     "time": "2026-12-06T23:06:57Z",
-     "url": "https://www.youtube.com/@ahmadtamis"
-    },
-    {
-     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lN1r14JyVE1HV827fOA4jwcUpML9JATe2vub3wBZwgdO1_u1mEpcWHSejRd9oj5lcaaA=s88-c-k-c0x00ffffff-no-rj",
-     "handle": "@agung007-q7e",
-     "id": "UCBxxWPx2zsvwnatIEvdkEag",
-     "name": "Agung007",
-     "points": 3,
-     "rank": 3,
-     "time": "2026-12-07T02:05:03Z",
-     "url": "https://www.youtube.com/@agung007-q7e"
-    },
-    {
-     "avatar": "https://yt3.ggpht.com/XDy5LXzxHNzM1tL6YyFKiryzPKBxvGlQNxNF2BP9WfjUm4QrE9dA2LyPU_SW0pMrfPhvQLUEWvk=s88-c-k-c0x00ffffff-no-rj",
-     "handle": "@enzzgm",
-     "id": "UCYQjLdlcAJoDKDmVRkSjLyQ",
-     "name": "@ENRIOCI",
-     "points": 2,
-     "rank": 4,
-     "time": "2026-12-07T02:37:47Z",
-     "url": "https://www.youtube.com/@enzzgm"
-    },
-    {
-     "avatar": "https://yt3.ggpht.com/pHzRNCIVHR_2Lcx_PvcxcGA5dKlyLOCdAxWhqjPKgyH3ZMAaKU8f1xsY4yjr9qDN0CHc6gPyUKE=s88-c-k-c0x00ffffff-no-rj",
-     "handle": "@kts_games",
-     "id": "UCJQtZW-_X7J5u6rfofIK3_g",
-     "name": "KTS_GAMES",
-     "points": 1,
-     "rank": 5,
-     "time": "2026-12-07T02:46:02Z",
-     "url": "https://www.youtube.com/@kts_games"
-    }
-   ]
   }
  ],
  "rules": {
@@ -2223,6 +2163,6 @@
  },
  "totals": {
   "people": 107,
-  "videos": 51
+  "videos": 52
  }
 }
