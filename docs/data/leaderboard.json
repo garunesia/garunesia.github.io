@@ -608,8 +608,47 @@
   "title": "Garunesia",
   "url": "https://www.youtube.com/@garunesia"
  },
- "generated_at": "2026-12-24T03:19:03Z",
+ "generated_at": "2026-12-24T11:31:45Z",
  "live": [
+  {
+   "closes": "2026-12-25T10:30:37Z",
+   "id": "Z947tHs1ykg",
+   "published": "2026-12-24T10:30:37Z",
+   "thumb": "https://i.ytimg.com/vi/Z947tHs1ykg/mqdefault.jpg",
+   "title": "11 Pemain Termahal ASEAN Jadi Satu Tim, Kok Bek Semua?!",
+   "top": [
+    {
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nkMQvnwxyr8NrUtp20CYsJyI23GNpso7j2EJV5XBTMaQdwxMYn-6v7r8clpD54LdAYYA=s48-c-k-c0x00ffffff-no-rj",
+     "handle": "@zamzamzainal-l7h",
+     "id": "UCnoATHVJW1rNR6T-lfqZ1HQ",
+     "name": "zamzamzainal-l7h",
+     "points": 5,
+     "rank": 1,
+     "time": "2026-12-24T10:51:42Z",
+     "url": "http://www.youtube.com/@zamzamzainal-l7h"
+    },
+    {
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kZ-oR5JsYPX6BZPGFI0MyH5z6fBzHejXAC_f8ltg49ZlMbg_5MxuEjsSyQzY8WhHfOvA=s48-c-k-c0x00ffffff-no-rj",
+     "handle": "@vioonaNaa",
+     "id": "UCK-8fAN_SkuurEVJIdXxu6g",
+     "name": "vioonaNaa",
+     "points": 4,
+     "rank": 2,
+     "time": "2026-12-24T11:27:59Z",
+     "url": "http://www.youtube.com/@vioonaNaa"
+    },
+    {
+     "avatar": "https://yt3.ggpht.com/kYCvPCeprnrbRVcmZKIcICwGEvEeSi828U8tsYxACNU_AD2TpIpr7AbrQqJEINZBO6mVvcCaNA=s48-c-k-c0x00ffffff-no-rj",
+     "handle": "@Sagitarius-rabut",
+     "id": "UC7JGRvu7FMOmnpBYt3pe3gg",
+     "name": "Sagitarius-rabut",
+     "points": 3,
+     "rank": 3,
+     "time": "2026-12-24T11:31:39Z",
+     "url": "http://www.youtube.com/@Sagitarius-rabut"
+    }
+   ]
+  },
   {
    "closes": "2026-12-24T12:20:13Z",
    "id": "PWqbuSGF7Mk",
@@ -646,6 +685,16 @@
      "rank": 3,
      "time": "2026-12-24T01:18:57Z",
      "url": "http://www.youtube.com/@DimasAlfariziramadhan-q4d5v"
+    },
+    {
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_miAAAPZKICt45qLVk9PCfhKibQpsxJuYKJ1jCv5OhzuED7_B4kfBYRTHdu6Lm8ocHlAQ=s48-c-k-c0x00ffffff-no-rj",
+     "handle": "@KhalidUmar-f7n",
+     "id": "UCNmLXtXJ8JgFrPOwEUJi_QA",
+     "name": "KhalidUmar-f7n",
+     "points": 2,
+     "rank": 4,
+     "time": "2026-12-24T05:01:05Z",
+     "url": "http://www.youtube.com/@KhalidUmar-f7n"
     }
    ]
   }
