@@ -608,7 +608,7 @@
   "title": "Garunesia",
   "url": "https://www.youtube.com/@garunesia"
  },
- "generated_at": "2027-01-01T08:25:36Z",
+ "generated_at": "2027-01-01T17:28:26Z",
  "live": [
   {
    "closes": "2027-01-02T06:25:13Z",
@@ -636,6 +636,36 @@
      "rank": 2,
      "time": "2027-01-01T07:44:53Z",
      "url": "http://www.youtube.com/@Alfat777"
+    },
+    {
+     "avatar": "https://yt3.ggpht.com/jnctEgjAKFImcqq4ARMbynnvncAmKjF72NTbR7nDFdShqnxHCKLTv-MEuAxthEtC5LPPGNQDWg=s88-c-k-c0x00ffffff-no-rj",
+     "handle": "@gibvaro99",
+     "id": "UCTWkwvnbu0krBlc2W4ZO1kQ",
+     "name": "Givaro @🇮🇩99",
+     "points": 3,
+     "rank": 3,
+     "time": "2027-01-01T08:40:39Z",
+     "url": "https://www.youtube.com/@gibvaro99"
+    },
+    {
+     "avatar": "https://yt3.ggpht.com/yDjdx3gyfwrGFh5A5vdf187A7hcIECBnHp4AgKeTSWBqha-TIrb4Rpw4HWWmKse30Ge82x_d4A=s48-c-k-c0x00ffffff-no-rj",
+     "handle": "@irsyanxd4691",
+     "id": "UCU-u_T96xTgiH2Qy74MRHeg",
+     "name": "irsyanxd4691",
+     "points": 2,
+     "rank": 4,
+     "time": "2027-01-01T08:45:30Z",
+     "url": "http://www.youtube.com/@irsyanxd4691"
+    },
+    {
+     "avatar": "https://yt3.ggpht.com/AvPbq6OgMW9tBQ2YuqrcDI8LhIEYxmuX3yYOXdosgx4CqABvB4JkKHVbFeJg1G4qRBMqfM8ygg=s48-c-k-c0x00ffffff-no-rj",
+     "handle": "@PET_GAMING-l1q",
+     "id": "UCbpfB0miP6kGeKTZkaSuPlQ",
+     "name": "PET_GAMING-l1q",
+     "points": 1,
+     "rank": 5,
+     "time": "2027-01-01T10:10:51Z",
+     "url": "http://www.youtube.com/@PET_GAMING-l1q"
     }
    ]
   }
